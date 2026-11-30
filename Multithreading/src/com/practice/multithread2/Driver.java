@@ -1,5 +1,5 @@
 package com.practice.multithread2;
-
+//multiple thread of a same obj... so 2 thread accesing the same variable
 public class Driver {
 
 	public static void main(String[] args) {
