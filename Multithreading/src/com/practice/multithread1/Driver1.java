@@ -1,5 +1,5 @@
 package com.practice.multithread1;
-
+// 2 object 2 thread .. accessing the instance variables of respectve obj.. so both prints 1, 1 2,2 ... not like thread 1 =1, thread2=2
 public class Driver1 {
 	public static void main(String[] args) throws InterruptedException {
 		MyClass t1 = new MyClass();
