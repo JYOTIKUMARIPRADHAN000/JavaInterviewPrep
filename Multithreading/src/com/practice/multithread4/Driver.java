@@ -4,9 +4,9 @@ public class Driver {
 
 	public static void main(String[] args) {
 		MyThread t1 = new MyThread();
-		MyThread tt1= new MyThread();
+		//MyThread tt1= new MyThread();
 		Thread t2 = new Thread(t1);
-		Thread t3 =new Thread(tt1);
+		Thread t3 =new Thread(t1);
 //		Thread t4 =new Thread(t2);
 //		Thread t5 =new Thread(t2);
 //		Thread t6 =new Thread(t2);
